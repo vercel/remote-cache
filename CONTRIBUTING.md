@@ -2,7 +2,7 @@
 
 This is a [Turborepo](https://turborepo.org/) using [pnpm workspaces](https://pnpm.io/workspaces). 
 
-To develop on the packages in this repo, use the steps bellow
+To develop on the packages in this repo, use the steps below.
 
 ## Table of Contents
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
